@@ -17,3 +17,6 @@ Hintergrund: Flächendesign von Waldgärten & komplexen Agroforstsystemen, ausge
 **4) (derzeitige) Begrenzungen**
 
 5) Zukunft: Kooperation?
+
+
+![grafik](https://github.com/user-attachments/assets/b6fad69e-72dd-4abe-aa97-ef1784fb62d3)
