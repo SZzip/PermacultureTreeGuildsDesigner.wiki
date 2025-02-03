@@ -15,12 +15,17 @@ Hintergrund: Flächendesign von Waldgärten & komplexen Agroforstsystemen, ausge
 **3) Wie funktioniert das Tool?**
 3.1) Set von Baumscheiben (Legende)
 3.1.1) pdfs mit versch. Maßstäben
-3.2) Grundkarte/Flächenplan mit Standortanalyse
-3.3)
+3.2) Grundkarte/Flächenplan mit Standortanalyse 
+3.2.1) Grafik für Sonnenerlauf, Klimadaten,.. 
+![grafik](https://github.com/user-attachments/assets/9d9fa9c8-f999-4fbc-80f1-b194eada2092)
+3.3) 
 
 **4) (derzeitige) Begrenzungen**
 
 5) Zukunft: Kooperation?
 
-
-![grafik](https://github.com/user-attachments/assets/b6fad69e-72dd-4abe-aa97-ef1784fb62d3)
+6) References
+- Books Crawford, Jack & Toensmeier
+- Project Managemant
+  - Input / Graphic Jörn
+  - Dragon Dreaming
