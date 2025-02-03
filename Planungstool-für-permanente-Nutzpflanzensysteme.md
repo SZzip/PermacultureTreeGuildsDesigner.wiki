@@ -3,8 +3,10 @@ Welcome to the PermacultureTreeGuildsDesigner wiki!
 **1) Idee/Absicht/Zweck**
 1.1) Vision/Ursprungsidee: eigene Planung und Grenzen der Planung mit Plänen
 Hintergrund: Flächendesign von Waldgärten & komplexen Agroforstsystemen, ausgehend von den zentralen Veröffentlichungen "Einen Waldgarten erschaffen" von Martin Crawford ("Creating A Forest Garden" im Original) und dem zweibändigen "Edible Forest Gardens" von Dave Jacke & Eric Toensmeier.
+
 1.2) Beispiele für Polykulturen
-1.3) Theorie Polykulturen/Waldgarten
+
+1.3) Theorie Polykulturen/Waldgarten (Idee zu Wirkzusammenhängen geben)
 
 **2) Anwendungsmöglichkeiten**
 2.1) visuelles Tool zum Flächendesign/zur konkreten Platzierung von Elementen
